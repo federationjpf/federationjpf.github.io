@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.federationjpf.twa",
+        "sha256_cert_fingerprints": ["EC:05:AE:C6:5D:09:6D:F3:EE:F5:AE:59:18:17:65:6F:54:BD:E6:07:DE:6C:8F:FE:CF:68:B4:36:2D:DE:75:2F"]
+      }
+    }]
